@@ -1,0 +1,46 @@
+table{
+    width: 100%;
+    border-collapse: collapse;
+     margin-top:20px;             
+} 
+th,td{                
+    padding: 12px;
+    text-align: center;
+}
+thead{
+    text-align: center;
+}
+h1{
+    text-align: center;
+}
+.search{
+    margin-left: 70%;
+}
+.on{
+    display: flex;
+    gap: 10px;
+    align-items: center; 
+    margin-left:88%;              
+}            
+.black{
+    background-color:black;
+    color: white;
+    border-radius: 5px;
+}
+.white{
+    background-color: white;
+    color: black;
+    border-radius: 5px;
+}
+.red{
+    background-color: red;
+    color: white;
+    border-radius: 5px;
+}
+.product-form p{
+    display: flex;
+    align-items: center;
+}
+.product-form label{
+    width: 110px;
+}
