@@ -1,0 +1,16 @@
+package com.example.blue;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.ResponseBody;
+
+
+@Controller
+public class WorldController {
+    @GetMapping("/world")
+    @ResponseBody
+    public String world() {
+        return "Hello world";
+    }
+    
+}
